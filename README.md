@@ -1,50 +1,27 @@
-# Welcome to your Expo app 👋
+# Ders Görev Takip Uygulaması 🌸📚
+Merhaba! Bu proje benim React Native öğrenirken yaptığım mobil uygulama ödevim. Ödev gereği kendi ders görevlerimizi ve günlük işlerimizi takip edebileceğimiz basit bir "To-Do" uygulaması geliştirdim.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📝 Uygulamanın Özellikleri
+Hocamızın bizden istediği tüm zorunlu özellikleri bu projeye eklemeye çalıştım:
+- Görevlerin başlığını ve açıklamasını yazabiliyorum. (Boş bırakırsam uyarı veriyor!)
+- Her göreve Kategori (Okul, Ev, İş) ve Öncelik (Az, Normal, Acil) seçebiliyorum.
+- Görevleri "Kaydet" butonuyla listeye ekleyebiliyorum.
+- İstediğim görevi "Tamamla" diyerek üstünü çizebiliyor veya "Sil" diyerek tamamen silebiliyorum.
+- Uygulamanın üstünde "Toplam", "Aktif" ve "Biten" görev sayılarını kendi kendine hesaplıyor.
+- Filtre butonlarıyla görevleri "Sadece Aktif Olanlar" veya "Bitenler" diye süzebiliyorum.
+- Tasarımını kendime göre pembe tonlarında ("pembesel") renklendirdim! Hazır şablon kullanmak yasak olduğu için sadece kendi `StyleSheet` kodlarımı kullandım.
 
-## Get started
+## 🛠 Neler Kullandım?
+- **React Native & Expo:** Projeyi telefonda çalıştırabilmek için.
+- **State Yönetimi:** Görevleri ve filtreleri hafızada tutmak için bolca `useState` kullandım.
+- **FlatList:** Görevleri alt alta dinamik bir şekilde yazdırmak için kullandım.
+- **Modüler Yapı:** Kodlar çok karışmasın diye stilleri `styles.js` dosyasında, uygulamanın kendisini `App.js` dosyasında topladım.
 
-1. Install dependencies
+## 🚀 Projeyi Çalıştırma (Hocalar İçin)
+Eğer projemi test etmek isterseniz şu adımları izleyebilirsiniz:
+1. Terminalden klasörün içine girip `npm install` yazın.
+2. Ardından `npx expo start` komutunu çalıştırın.
+3. Telefonunuzdaki **Expo Go** uygulamasını açıp ekrandaki QR kodu okutarak uygulamayı test edebilirsiniz.
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+*Not: Bu uygulama tamamen bir ders ödevi projesidir, yeni öğrendiğim bilgileri pratik etmek amacıyla yapılmıştır. İncelendiği için teşekkür ederim! ✨*
